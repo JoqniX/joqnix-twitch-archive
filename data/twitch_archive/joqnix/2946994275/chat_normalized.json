@@ -1,0 +1,2535 @@
+{
+  "vod_id": "2946994275",
+  "streamer": {
+    "name": "JoqniX",
+    "login": "joqnix",
+    "id": 178918623
+  },
+  "video": {
+    "title": "Gureilla Stream & Zatsudan \u250a \u2726 Headless Dual PC Setup is here + new apartment! ~ EN/JP | JoqniX",
+    "created_at": "2026-12-02T11:09:08Z",
+    "duration": 11507,
+    "game": "Just Chatting"
+  },
+  "messages": [
+    {
+      "id": "27a86325-b856-4316-83b3-26702120dc71",
+      "timestamp_seconds": 9,
+      "timestamp_hms": "00:00:09",
+      "timestamp_iso": "2026-12-02T11:09:16.921Z",
+      "user": {
+        "id": "237719657",
+        "display_name": "Fossabot",
+        "login": "fossabot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/719a0ffa-6c86-4321-83f1-44990fd644bc-profile_image-70x70.png",
+        "color": "#1976D2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "JoqniX is now live! Streaming Just Chatting: Gureilla Stream & Zatsudan \u250a \u2726 Headless Dual PC Setup is here + new apartment! ~ EN/JP | JoqniX"
+        }
+      ]
+    },
+    {
+      "id": "47a6905b-d0af-4f93-8714-ac2931a44c81",
+      "timestamp_seconds": 9,
+      "timestamp_hms": "00:00:09",
+      "timestamp_iso": "2026-12-02T11:09:17.219Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Sery_Bot is here "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a4648bf8dbbd4b8380c59c8c761427c1",
+          "name": "seryboArrive"
+        }
+      ]
+    },
+    {
+      "id": "432d94ae-110f-406a-8d28-66d7fa513ffc",
+      "timestamp_seconds": 35,
+      "timestamp_hms": "00:00:35",
+      "timestamp_iso": "2026-12-02T11:09:43.395Z",
+      "user": {
+        "id": "237719657",
+        "display_name": "Fossabot",
+        "login": "fossabot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/719a0ffa-6c86-4321-83f1-44990fd644bc-profile_image-70x70.png",
+        "color": "#1976D2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "@joqnix just tweeted: Gureilla Stream &amp; Zatsudan \u250a \u2726 Headless Dual PC Setup is here + new apartment! ~ EN/JP | JoqniX https://t.co/RBxQmQOF0Z - https://x.com/joqnix/status/2128084171364991282"
+        }
+      ]
+    },
+    {
+      "id": "5668df2d-b399-418b-92de-779a7e392664",
+      "timestamp_seconds": 545,
+      "timestamp_hms": "00:09:05",
+      "timestamp_iso": "2026-12-02T11:18:13.423Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "An ad break is starting soon! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    },
+    {
+      "id": "fa778aa5-2fc2-43d7-8ead-475da462acf9",
+      "timestamp_seconds": 603,
+      "timestamp_hms": "00:10:03",
+      "timestamp_iso": "2026-12-02T11:19:11.351Z",
+      "user": {
+        "id": "653164267",
+        "display_name": "dj_mator906",
+        "login": "dj_mator906",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/1a13d0a7-00dd-4680-bc61-4a967d18523e-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": []
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Konichiwa minna"
+        }
+      ]
+    },
+    {
+      "id": "6d91d7a6-697e-4de4-8574-69d7d3e72d11",
+      "timestamp_seconds": 613,
+      "timestamp_hms": "00:10:13",
+      "timestamp_iso": "2026-12-02T11:19:21.665Z",
+      "user": {
+        "id": "653164267",
+        "display_name": "dj_mator906",
+        "login": "dj_mator906",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/1a13d0a7-00dd-4680-bc61-4a967d18523e-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": []
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "how are you all doing?"
+        }
+      ]
+    },
+    {
+      "id": "0088d369-1ee8-46b7-9111-1aa774e9d8bf",
+      "timestamp_seconds": 616,
+      "timestamp_hms": "00:10:16",
+      "timestamp_iso": "2026-12-02T11:19:24.001Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "A 90 second ad break is starting! Thank you for sticking with us through this break! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a4648bf8dbbd4b8380c59c8c761427c1",
+          "name": "seryboArrive"
+        },
+        {
+          "type": "text",
+          "text": " Ads help support my content. Consider subscribing to remove ads and support the stream!"
+        }
+      ]
+    },
+    {
+      "id": "bf4bdd48-fcd9-44b3-bd88-81829c1ba491",
+      "timestamp_seconds": 706,
+      "timestamp_hms": "00:11:46",
+      "timestamp_iso": "2026-12-02T11:20:54.038Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "The ad break is finishing now! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a4648bf8dbbd4b8380c59c8c761427c1",
+          "name": "seryboArrive"
+        }
+      ]
+    },
+    {
+      "id": "b76692d6-b5e0-438d-b823-1daec4663c8f",
+      "timestamp_seconds": 2010,
+      "timestamp_hms": "00:33:30",
+      "timestamp_iso": "2026-12-02T11:42:38.689Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "emote",
+          "id": "emotesv2_5a76dcec7010435caea73b47dd660a3d",
+          "name": "joqnixHappy"
+        },
+        {
+          "type": "text",
+          "text": " \u3053\u3093\u3070\u3093\u306f"
+        }
+      ]
+    },
+    {
+      "id": "9971ad2e-af15-4345-a223-ec5d3b16b9a9",
+      "timestamp_seconds": 2048,
+      "timestamp_hms": "00:34:08",
+      "timestamp_iso": "2026-12-02T11:43:16.561Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "\u5f15\u3063\u8d8a\u3057\u305f\u3093\u3067\u3059\u304b\uff01\uff1f\u3069\u3046\u3057\u3066\u2026\u2026\uff1f"
+        }
+      ]
+    },
+    {
+      "id": "1bf6c849-4249-47af-b20d-75cfedb6d826",
+      "timestamp_seconds": 2151,
+      "timestamp_hms": "00:35:51",
+      "timestamp_iso": "2026-12-02T11:44:58.706Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "\u56de\u7dda\u5f15\u304d\u7d42\u308f\u3063\u3066\u306a\u3044\u3068\u96e3\u3057\u3044\u3067\u3059\u3088\u306d\ud83e\udd14"
+        }
+      ]
+    },
+    {
+      "id": "0e3c8f79-f0db-4854-bda6-d6f5d380175b",
+      "timestamp_seconds": 2164,
+      "timestamp_hms": "00:36:04",
+      "timestamp_iso": "2026-12-02T11:45:12.097Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "\u5149\u56de\u7dda\uff01\uff1f\u3044\u3044\u3067\u3059\u306d "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_5a76dcec7010435caea73b47dd660a3d",
+          "name": "joqnixHappy"
+        }
+      ]
+    },
+    {
+      "id": "52a3a9b8-4557-483f-899a-bc57d808158c",
+      "timestamp_seconds": 2295,
+      "timestamp_hms": "00:38:15",
+      "timestamp_iso": "2026-12-02T11:47:22.915Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "\u3052\u3093\u304d "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_5a76dcec7010435caea73b47dd660a3d",
+          "name": "joqnixHappy"
+        },
+        {
+          "type": "text",
+          "text": " \u306d\u3080\u3044\u3067\u3059\uff01"
+        }
+      ]
+    },
+    {
+      "id": "3c684fb6-5a45-4a60-b915-627187c60b9b",
+      "timestamp_seconds": 2307,
+      "timestamp_hms": "00:38:27",
+      "timestamp_iso": "2026-12-02T11:47:35.427Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "\u6bce\u65e5\u304a\u6e6f\u304c\u3060\u3044\u3058 "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a802d24f3146407ca3233e0656e7f270",
+          "name": "joqnixSaddo"
+        }
+      ]
+    },
+    {
+      "id": "63255d28-03cb-4d2e-95d4-2b3ab91bbac0",
+      "timestamp_seconds": 2336,
+      "timestamp_hms": "00:38:56",
+      "timestamp_iso": "2026-12-02T11:48:04.227Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "\u306a\u308b\u307b\u3069\uff01"
+        }
+      ]
+    },
+    {
+      "id": "ffc807ae-8fc4-43db-b53a-99d42ccf4e66",
+      "timestamp_seconds": 2349,
+      "timestamp_hms": "00:39:09",
+      "timestamp_iso": "2026-12-02T11:48:17.482Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "An ad break is starting soon! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    },
+    {
+      "id": "6b10e02e-47b1-4cb2-99b4-4be1c9d48487",
+      "timestamp_seconds": 2416,
+      "timestamp_hms": "00:40:16",
+      "timestamp_iso": "2026-12-02T11:49:24.024Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "A 90 second ad break is starting! Thank you for sticking with us through this break! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a4648bf8dbbd4b8380c59c8c761427c1",
+          "name": "seryboArrive"
+        },
+        {
+          "type": "text",
+          "text": " Ads help support my content. Consider subscribing to remove ads and support the stream!"
+        }
+      ]
+    },
+    {
+      "id": "0d06154a-a3de-433b-b1b1-a7c5a8a4abc6",
+      "timestamp_seconds": 2506,
+      "timestamp_hms": "00:41:46",
+      "timestamp_iso": "2026-12-02T11:50:54.011Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "The ad break is finishing now! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a4648bf8dbbd4b8380c59c8c761427c1",
+          "name": "seryboArrive"
+        }
+      ]
+    },
+    {
+      "id": "be6629a5-094a-4229-a35d-ad0db99e74fc",
+      "timestamp_seconds": 2571,
+      "timestamp_hms": "00:42:51",
+      "timestamp_iso": "2026-12-02T11:51:59.457Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "mod-founder",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "EkajAulus subscribed at Tier 1. They've subscribed for 3 months, currently on a 3 month streak! Your avatar looks so dead to look at... the eyes staring at my very soul "
+        },
+        {
+          "type": "emote",
+          "id": "6",
+          "name": "O_o"
+        }
+      ]
+    },
+    {
+      "id": "ed4d5c5e-1d4e-4e27-aee6-b4d7fbb5e82f",
+      "timestamp_seconds": 2675,
+      "timestamp_hms": "00:44:35",
+      "timestamp_iso": "2026-12-02T11:53:43.06Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "\u304a\u304b\u3048\u308a\u306a\u3055\u3044 "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_5a76dcec7010435caea73b47dd660a3d",
+          "name": "joqnixHappy"
+        }
+      ]
+    },
+    {
+      "id": "8cf8acbb-3b67-4d58-aafc-34aa96dff940",
+      "timestamp_seconds": 2683,
+      "timestamp_hms": "00:44:43",
+      "timestamp_iso": "2026-12-02T11:53:50.927Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "mod-founder",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "guess what"
+        }
+      ]
+    },
+    {
+      "id": "0db645da-0b5a-4538-93f6-65679ee5d745",
+      "timestamp_seconds": 2700,
+      "timestamp_hms": "00:45:00",
+      "timestamp_iso": "2026-12-02T11:54:08.584Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "I became an official Twitch DJ"
+        }
+      ]
+    },
+    {
+      "id": "acc9c975-a96d-464b-8537-0cfc4d35e183",
+      "timestamp_seconds": 2710,
+      "timestamp_hms": "00:45:10",
+      "timestamp_iso": "2026-12-02T11:54:18.323Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "They gave me a purple badge "
+        },
+        {
+          "type": "emote",
+          "id": "555555560",
+          "name": ":D"
+        }
+      ]
+    },
+    {
+      "id": "9243605f-1aba-463b-a0f3-fc2eeb60b381",
+      "timestamp_seconds": 2737,
+      "timestamp_hms": "00:45:37",
+      "timestamp_iso": "2026-12-02T11:54:45.115Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "I MADE MUSIC FOR YOU !!!!"
+        }
+      ]
+    },
+    {
+      "id": "b0fb2b6f-2683-4877-bf33-7c768243c9de",
+      "timestamp_seconds": 2738,
+      "timestamp_hms": "00:45:38",
+      "timestamp_iso": "2026-12-02T11:54:46.451Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "emote",
+          "id": "555555571",
+          "name": "O_O"
+        }
+      ]
+    },
+    {
+      "id": "e92b462f-fab7-49cb-8538-3958c51fe3e5",
+      "timestamp_seconds": 2750,
+      "timestamp_hms": "00:45:50",
+      "timestamp_iso": "2026-12-02T11:54:58.644Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "And I started DJ-ing about 2-3 months ago"
+        }
+      ]
+    },
+    {
+      "id": "0d0e426a-7857-48a1-952f-5d9a2af2910d",
+      "timestamp_seconds": 2758,
+      "timestamp_hms": "00:45:58",
+      "timestamp_iso": "2026-12-02T11:55:06Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "It is like that"
+        }
+      ]
+    },
+    {
+      "id": "32770d0c-8c44-4e6a-8748-cc5bdcc22e7f",
+      "timestamp_seconds": 2772,
+      "timestamp_hms": "00:46:12",
+      "timestamp_iso": "2026-12-02T11:55:20.548Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "But you need 500 followers and affiliate status"
+        }
+      ]
+    },
+    {
+      "id": "999f4af8-018d-4d9b-ba72-d3f6f4425c31",
+      "timestamp_seconds": 2785,
+      "timestamp_hms": "00:46:25",
+      "timestamp_iso": "2026-12-02T11:55:33.185Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "And you need to hold an active OAC Channel on YouTube"
+        }
+      ]
+    },
+    {
+      "id": "a8447b52-311a-40cb-a821-cd7ef17578c8",
+      "timestamp_seconds": 2835,
+      "timestamp_hms": "00:47:15",
+      "timestamp_iso": "2026-12-02T11:56:23.355Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Or Spotify artist account with 25,000+ quarterly streams or 2,500+ monthly streams on sportify for two or more songs"
+        }
+      ]
+    },
+    {
+      "id": "95c1f380-d3cb-4925-9e59-7ce46c8e24cf",
+      "timestamp_seconds": 2914,
+      "timestamp_hms": "00:48:34",
+      "timestamp_iso": "2026-12-02T11:57:42.35Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "I'm now an Esports Agent"
+        }
+      ]
+    },
+    {
+      "id": "177edb6a-bba5-4bea-ade8-e4d820e21484",
+      "timestamp_seconds": 2916,
+      "timestamp_hms": "00:48:36",
+      "timestamp_iso": "2026-12-02T11:57:44.09Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "emote",
+          "id": "1",
+          "name": ":)"
+        }
+      ]
+    },
+    {
+      "id": "10a9e456-35b8-4780-ad6c-e05846064e35",
+      "timestamp_seconds": 2954,
+      "timestamp_hms": "00:49:14",
+      "timestamp_iso": "2026-12-02T11:58:22.067Z",
+      "user": {
+        "id": "435965427",
+        "display_name": "EkajAulus",
+        "login": "ekajaulus",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/33e35d42-9754-45bd-8637-709182ad57be-profile_image-70x70.png",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "subscriber",
+            "version": "3"
+          },
+          {
+            "_id": "twitch-dj",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "I also became a Founding member to the Twitch Moderator's Club"
+        }
+      ]
+    },
+    {
+      "id": "e16d70ea-0f85-4c54-80e9-6b61daa4424e",
+      "timestamp_seconds": 4149,
+      "timestamp_hms": "01:09:09",
+      "timestamp_iso": "2026-12-02T12:18:17.296Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "An ad break is starting soon! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    },
+    {
+      "id": "68f8f677-9c28-4118-b577-dd708b2e6107",
+      "timestamp_seconds": 4216,
+      "timestamp_hms": "01:10:16",
+      "timestamp_iso": "2026-12-02T12:19:24.158Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "A 90 second ad break is starting! Thank you for sticking with us through this break! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_6b30e6913df444a18638bd61781e7c6f",
+          "name": "seryboDance"
+        },
+        {
+          "type": "text",
+          "text": " Ads help support my content. Consider subscribing to remove ads and support the stream!"
+        }
+      ]
+    },
+    {
+      "id": "34ea02e5-8907-4794-a71b-58edad6ef9ad",
+      "timestamp_seconds": 4306,
+      "timestamp_hms": "01:11:46",
+      "timestamp_iso": "2026-12-02T12:20:54.025Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "The ad break is finishing now! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_6b30e6913df444a18638bd61781e7c6f",
+          "name": "seryboDance"
+        }
+      ]
+    },
+    {
+      "id": "c3c5b24e-a4b4-430c-b790-44be8a84f249",
+      "timestamp_seconds": 5949,
+      "timestamp_hms": "01:39:09",
+      "timestamp_iso": "2026-12-02T12:48:17.49Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "An ad break is starting soon! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    },
+    {
+      "id": "58d0b542-417b-4ab1-bc89-123c28341f51",
+      "timestamp_seconds": 6016,
+      "timestamp_hms": "01:40:16",
+      "timestamp_iso": "2026-12-02T12:49:24.006Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "A 90 second ad break is starting! Thank you for sticking with us through this break! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_6b30e6913df444a18638bd61781e7c6f",
+          "name": "seryboDance"
+        },
+        {
+          "type": "text",
+          "text": " Ads help support my content. Consider subscribing to remove ads and support the stream!"
+        }
+      ]
+    },
+    {
+      "id": "0938f60f-69fc-43da-b91d-caed5582eb71",
+      "timestamp_seconds": 6106,
+      "timestamp_hms": "01:41:46",
+      "timestamp_iso": "2026-12-02T12:50:54.009Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "The ad break is finishing now! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_6b30e6913df444a18638bd61781e7c6f",
+          "name": "seryboDance"
+        }
+      ]
+    },
+    {
+      "id": "4233f83f-214a-4f4a-9bd7-1b1f423d53f5",
+      "timestamp_seconds": 7749,
+      "timestamp_hms": "02:09:09",
+      "timestamp_iso": "2026-12-02T13:18:17.554Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "An ad break is starting soon! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    },
+    {
+      "id": "873e91f3-0e23-4cac-8664-36e684e98780",
+      "timestamp_seconds": 7816,
+      "timestamp_hms": "02:10:16",
+      "timestamp_iso": "2026-12-02T13:19:24.025Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "A 90 second ad break is starting! Thank you for sticking with us through this break! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a4648bf8dbbd4b8380c59c8c761427c1",
+          "name": "seryboArrive"
+        },
+        {
+          "type": "text",
+          "text": " Ads help support my content. Consider subscribing to remove ads and support the stream!"
+        }
+      ]
+    },
+    {
+      "id": "201a91eb-fe56-46e6-ba71-3dd824e2001b",
+      "timestamp_seconds": 7906,
+      "timestamp_hms": "02:11:46",
+      "timestamp_iso": "2026-12-02T13:20:54.001Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "The ad break is finishing now! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a4648bf8dbbd4b8380c59c8c761427c1",
+          "name": "seryboArrive"
+        }
+      ]
+    },
+    {
+      "id": "e70fdb78-9b60-4786-ad65-2d034538bb7f",
+      "timestamp_seconds": 8666,
+      "timestamp_hms": "02:24:26",
+      "timestamp_iso": "2026-12-02T13:33:34.105Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Rokuyash subscribed at Tier 1. They've subscribed for 27 months, currently on a 3 month streak! Dayumn shawty"
+        }
+      ]
+    },
+    {
+      "id": "33a57e4a-afff-4503-a3ee-07274c4fa1bc",
+      "timestamp_seconds": 8694,
+      "timestamp_hms": "02:24:54",
+      "timestamp_iso": "2026-12-02T13:34:02.162Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Lies i havent streamed in days"
+        }
+      ]
+    },
+    {
+      "id": "88b8f482-7ee7-45d1-97ef-cd7480e6c0ad",
+      "timestamp_seconds": 8730,
+      "timestamp_hms": "02:25:30",
+      "timestamp_iso": "2026-12-02T13:34:38.229Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "please do so"
+        }
+      ]
+    },
+    {
+      "id": "e9f1d619-c1e4-4873-b2a9-14097235ea9a",
+      "timestamp_seconds": 8834,
+      "timestamp_hms": "02:27:14",
+      "timestamp_iso": "2026-12-02T13:36:22.439Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "you can also move it no worries"
+        }
+      ]
+    },
+    {
+      "id": "4f67f208-bc96-4092-9f81-473db2bca725",
+      "timestamp_seconds": 8844,
+      "timestamp_hms": "02:27:24",
+      "timestamp_iso": "2026-12-02T13:36:32.482Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "where in japan?"
+        }
+      ]
+    },
+    {
+      "id": "5baeb051-2197-48a8-aff6-1d325d9329a6",
+      "timestamp_seconds": 8921,
+      "timestamp_hms": "02:28:41",
+      "timestamp_iso": "2026-12-02T13:37:49.044Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "no i meant there is jio and airtel in japan"
+        }
+      ]
+    },
+    {
+      "id": "bd70ac03-b719-4f6d-80e2-a9cb572db999",
+      "timestamp_seconds": 8954,
+      "timestamp_hms": "02:29:14",
+      "timestamp_iso": "2026-12-02T13:38:21.797Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "you said jio or airtel fiber thats what i said lmao"
+        }
+      ]
+    },
+    {
+      "id": "f47c89de-a39a-4596-9770-77c4df67d142",
+      "timestamp_seconds": 8977,
+      "timestamp_hms": "02:29:37",
+      "timestamp_iso": "2026-12-02T13:38:44.973Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "should be like 50$ a month"
+        }
+      ]
+    },
+    {
+      "id": "a99da18f-3bde-4ad9-b4e9-dcf5dca331c7",
+      "timestamp_seconds": 9000,
+      "timestamp_hms": "02:30:00",
+      "timestamp_iso": "2026-12-02T13:39:08.455Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "yeah starlink is that"
+        }
+      ]
+    },
+    {
+      "id": "3b2afd10-9777-4277-9fd8-2b1f47fdbe9b",
+      "timestamp_seconds": 9040,
+      "timestamp_hms": "02:30:40",
+      "timestamp_iso": "2026-12-02T13:39:48.354Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "sorry its only 3550 yen"
+        }
+      ]
+    },
+    {
+      "id": "5110807f-08b8-4096-9d02-e45fc1d163de",
+      "timestamp_seconds": 9079,
+      "timestamp_hms": "02:31:19",
+      "timestamp_iso": "2026-12-02T13:40:27.547Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "can u not rent it"
+        }
+      ]
+    },
+    {
+      "id": "c9d5022c-3de7-4c83-8c73-24730c04c37e",
+      "timestamp_seconds": 9305,
+      "timestamp_hms": "02:35:05",
+      "timestamp_iso": "2026-12-02T13:44:12.712Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "buy second hand gpu japan has good source"
+        }
+      ]
+    },
+    {
+      "id": "737e4edd-a6a3-45a8-a8b1-697993ce098d",
+      "timestamp_seconds": 9324,
+      "timestamp_hms": "02:35:24",
+      "timestamp_iso": "2026-12-02T13:44:32.15Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "ohh nice how much yen"
+        }
+      ]
+    },
+    {
+      "id": "e85fc692-1c1c-4279-bed5-a48150c5dc3b",
+      "timestamp_seconds": 9366,
+      "timestamp_hms": "02:36:06",
+      "timestamp_iso": "2026-12-02T13:45:14.002Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "should have bought the 9060XT instead"
+        }
+      ]
+    },
+    {
+      "id": "58b583b3-a6be-43fc-8225-d0a16882a2bb",
+      "timestamp_seconds": 9391,
+      "timestamp_hms": "02:36:31",
+      "timestamp_iso": "2026-12-02T13:45:39.125Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "you ofc wait"
+        }
+      ]
+    },
+    {
+      "id": "d6a4222b-6b76-4454-afd8-1796a58347e0",
+      "timestamp_seconds": 9422,
+      "timestamp_hms": "02:37:02",
+      "timestamp_iso": "2026-12-02T13:46:09.751Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "i need to go take care its been days since i last came online"
+        }
+      ]
+    },
+    {
+      "id": "fdcfc1df-db03-4277-93c3-41bdb36523ca",
+      "timestamp_seconds": 9549,
+      "timestamp_hms": "02:39:09",
+      "timestamp_iso": "2026-12-02T13:48:17.517Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "An ad break is starting soon! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    },
+    {
+      "id": "77fe5245-c9b0-45a7-b2f0-f64e70f32785",
+      "timestamp_seconds": 9597,
+      "timestamp_hms": "02:39:57",
+      "timestamp_iso": "2026-12-02T13:49:04.991Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "\u304a\u56f0\u308a\u3067\u3059\u304b "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_5a76dcec7010435caea73b47dd660a3d",
+          "name": "joqnixHappy"
+        }
+      ]
+    },
+    {
+      "id": "5d758788-571c-49ee-9601-a27039992bee",
+      "timestamp_seconds": 9616,
+      "timestamp_hms": "02:40:16",
+      "timestamp_iso": "2026-12-02T13:49:24.278Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "A 90 second ad break is starting! Thank you for sticking with us through this break! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        },
+        {
+          "type": "text",
+          "text": " Ads help support my content. Consider subscribing to remove ads and support the stream!"
+        }
+      ]
+    },
+    {
+      "id": "704b2a61-41b1-4839-ba51-89087a3dc14e",
+      "timestamp_seconds": 9674,
+      "timestamp_hms": "02:41:14",
+      "timestamp_iso": "2026-12-02T13:50:22.272Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "\u5916\u56fd\u306e\u4eba\u306f\u8003\u3048\u308b\u3053\u3068\u304c\u591a\u304f\u3066\u5927\u5909\u305d\u3046\u3067\u3059\u306d "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a802d24f3146407ca3233e0656e7f270",
+          "name": "joqnixSaddo"
+        }
+      ]
+    },
+    {
+      "id": "76c2befd-dd91-4e78-9bf6-30087b020b15",
+      "timestamp_seconds": 9706,
+      "timestamp_hms": "02:41:46",
+      "timestamp_iso": "2026-12-02T13:50:54.067Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "The ad break is finishing now! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    },
+    {
+      "id": "ceb3b13d-8a97-4bec-bd74-b757eb8a16bc",
+      "timestamp_seconds": 9836,
+      "timestamp_hms": "02:43:56",
+      "timestamp_iso": "2026-12-02T13:53:03.808Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "\u3044\u3044\u56de\u7dda\u306f\u3044\u3044\u304a\u5024\u6bb5 "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a802d24f3146407ca3233e0656e7f270",
+          "name": "joqnixSaddo"
+        }
+      ]
+    },
+    {
+      "id": "6d1d2488-a3aa-4cec-89f2-91ae72173c04",
+      "timestamp_seconds": 9953,
+      "timestamp_hms": "02:45:53",
+      "timestamp_iso": "2026-12-02T13:55:00.777Z",
+      "user": {
+        "id": "496333133",
+        "display_name": "\u3081\u3044\u306f\u3050",
+        "login": "user_mei_hug_4869",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/665b5309-9476-447d-be65-c6287d3e0ddc-profile_image-70x70.png",
+        "color": "#F0FDFF",
+        "badges": [
+          {
+            "_id": "share-the-love",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "\u82f1\u8a9e\u308f\u304b\u308b\u4eba\u51fa\u3066\u304f\u308c\u308b\u304b\u306a\u2026\u2026"
+        }
+      ]
+    },
+    {
+      "id": "76c96183-12e2-4522-b308-ba6df71f1175",
+      "timestamp_seconds": 11153,
+      "timestamp_hms": "03:05:53",
+      "timestamp_iso": "2026-12-02T14:15:00.756Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "emote",
+          "id": "emotesv2_86a389f01e6549f99f1609fec9678fb8",
+          "name": "lachesisCatStare"
+        }
+      ]
+    },
+    {
+      "id": "a6f1423c-1282-4e13-b65a-5f92449b5695",
+      "timestamp_seconds": 11158,
+      "timestamp_hms": "03:05:58",
+      "timestamp_iso": "2026-12-02T14:15:05.957Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Execute me"
+        }
+      ]
+    },
+    {
+      "id": "50129b43-bd97-4989-a3fa-fe294622ec18",
+      "timestamp_seconds": 11162,
+      "timestamp_hms": "03:06:02",
+      "timestamp_iso": "2026-12-02T14:15:10.107Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "I lost my stream"
+        }
+      ]
+    },
+    {
+      "id": "d3709feb-dbd3-4d99-abcd-305bb9c1c49e",
+      "timestamp_seconds": 11171,
+      "timestamp_hms": "03:06:11",
+      "timestamp_iso": "2026-12-02T14:15:19.062Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Streak"
+        }
+      ]
+    },
+    {
+      "id": "a941b8fe-0491-479e-a92b-421e61a35409",
+      "timestamp_seconds": 11193,
+      "timestamp_hms": "03:06:33",
+      "timestamp_iso": "2026-12-02T14:15:41.564Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Skin me alive"
+        }
+      ]
+    },
+    {
+      "id": "44faa15b-bf30-4ea9-bfaa-26712b1c0bfa",
+      "timestamp_seconds": 11227,
+      "timestamp_hms": "03:07:07",
+      "timestamp_iso": "2026-12-02T14:16:14.83Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Eat me then "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_86a389f01e6549f99f1609fec9678fb8",
+          "name": "lachesisCatStare"
+        }
+      ]
+    },
+    {
+      "id": "e49e6581-88d9-4c00-9190-d284dbbedec0",
+      "timestamp_seconds": 11235,
+      "timestamp_hms": "03:07:15",
+      "timestamp_iso": "2026-12-02T14:16:23.172Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "I will definitely be tasty"
+        }
+      ]
+    },
+    {
+      "id": "77d22a92-375a-418d-a46d-a9259b1c9f64",
+      "timestamp_seconds": 11286,
+      "timestamp_hms": "03:08:06",
+      "timestamp_iso": "2026-12-02T14:17:14.496Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Anyways"
+        }
+      ]
+    },
+    {
+      "id": "30457708-9e2b-43f9-8ded-4c4d095ba4ee",
+      "timestamp_seconds": 11291,
+      "timestamp_hms": "03:08:11",
+      "timestamp_iso": "2026-12-02T14:17:18.987Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "I hope you are doing well"
+        }
+      ]
+    },
+    {
+      "id": "ccd3cdc7-e7d9-4952-870a-f5f9771f133b",
+      "timestamp_seconds": 11294,
+      "timestamp_hms": "03:08:14",
+      "timestamp_iso": "2026-12-02T14:17:21.827Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "See you tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "5467c430-ea69-447f-ac9b-fd91d35ba2d9",
+      "timestamp_seconds": 11296,
+      "timestamp_hms": "03:08:16",
+      "timestamp_iso": "2026-12-02T14:17:24.06Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "emote",
+          "id": "emotesv2_ab177114b2e54826a9513c27a207b9a7",
+          "name": "lachesisCatWave"
+        }
+      ]
+    },
+    {
+      "id": "b2af2a50-c7d4-423f-ac04-f72d7f349690",
+      "timestamp_seconds": 11329,
+      "timestamp_hms": "03:08:49",
+      "timestamp_iso": "2026-12-02T14:17:57.088Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "emote",
+          "id": "emotesv2_4af70d6f45a043f598281ce5d9775cff",
+          "name": "uchuuYayyippee"
+        },
+        {
+          "type": "text",
+          "text": " new pc?"
+        }
+      ]
+    },
+    {
+      "id": "04cfe25b-cc18-4f8a-8fcd-231735ba2a98",
+      "timestamp_seconds": 11349,
+      "timestamp_hms": "03:09:09",
+      "timestamp_iso": "2026-12-02T14:18:17.592Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "An ad break is starting soon! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    },
+    {
+      "id": "11cad526-57b2-439e-9114-8c155c016b21",
+      "timestamp_seconds": 11352,
+      "timestamp_hms": "03:09:12",
+      "timestamp_iso": "2026-12-02T14:18:19.948Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Let's goo "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_3cc9d77176884532a07d1551af2c0270",
+          "name": "uchuuHeartLoveLuv"
+        }
+      ]
+    },
+    {
+      "id": "f56a879c-bd94-4601-9c63-6ba247a5acdd",
+      "timestamp_seconds": 11365,
+      "timestamp_hms": "03:09:25",
+      "timestamp_iso": "2026-12-02T14:18:32.955Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "And you tell us you are broke "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_86a389f01e6549f99f1609fec9678fb8",
+          "name": "lachesisCatStare"
+        }
+      ]
+    },
+    {
+      "id": "e9dd0baa-309a-4225-ba31-68436785e09c",
+      "timestamp_seconds": 11416,
+      "timestamp_hms": "03:10:16",
+      "timestamp_iso": "2026-12-02T14:19:23.846Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "A 90 second ad break is starting! Thank you for sticking with us through this break! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        },
+        {
+          "type": "text",
+          "text": " Ads help support my content. Consider subscribing to remove ads and support the stream!"
+        }
+      ]
+    },
+    {
+      "id": "e849fc4d-2024-48da-9adf-8d6ad2dc133f",
+      "timestamp_seconds": 11419,
+      "timestamp_hms": "03:10:19",
+      "timestamp_iso": "2026-12-02T14:19:27.609Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "emote",
+          "id": "emotesv2_45ebef57aa2e429aa302fdc04a8b8149",
+          "name": "lachesisFlower"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_2e86f06c5ffa4742ba6211917a439ef0",
+          "name": "lachesisNodders"
+        }
+      ]
+    },
+    {
+      "id": "d56eca97-42be-4d54-a29a-28b401704c5d",
+      "timestamp_seconds": 11430,
+      "timestamp_hms": "03:10:30",
+      "timestamp_iso": "2026-12-02T14:19:38.132Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Byee"
+        }
+      ]
+    },
+    {
+      "id": "ae6cd775-3154-47c1-9883-5b81f389aaff",
+      "timestamp_seconds": 11435,
+      "timestamp_hms": "03:10:35",
+      "timestamp_iso": "2026-12-02T14:19:43.288Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "emote",
+          "id": "emotesv2_9de7e829b02742859872ff973390bcc2",
+          "name": "lachesisPat"
+        }
+      ]
+    },
+    {
+      "id": "3ac8fd68-a2aa-4136-b835-89aa9e0c55c0",
+      "timestamp_seconds": 11451,
+      "timestamp_hms": "03:10:51",
+      "timestamp_iso": "2026-12-02T14:19:59.61Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "charizard",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Good night"
+        }
+      ]
+    },
+    {
+      "id": "df5b4180-b953-483c-8b53-29333e8f9c43",
+      "timestamp_seconds": 11506,
+      "timestamp_hms": "03:11:46",
+      "timestamp_iso": "2026-12-02T14:20:54.138Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "The ad break is finishing now! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    }
+  ]
+}
