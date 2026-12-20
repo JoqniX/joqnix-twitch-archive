@@ -1,0 +1,1301 @@
+{
+  "vod_id": "2963867432",
+  "streamer": {
+    "name": "JoqniX",
+    "login": "joqnix",
+    "id": 178918623
+  },
+  "video": {
+    "title": "\u304a\u305d\u3068\u96d1\u8ac7\u30fbOutdoor Stream #28\u250a \u2726 It's Snowing in Japan\u2744\ufe0f ! My First reaction to snow! \ud83c\udf8b\ud83c\udf1f\u2728~ EN/JP | JoqniX",
+    "created_at": "2026-12-20T09:35:03Z",
+    "duration": 4021,
+    "game": "IRL"
+  },
+  "messages": [
+    {
+      "id": "ed38352a-912c-4a8c-9e8a-24cdd4532f50",
+      "timestamp_seconds": 13,
+      "timestamp_hms": "00:00:13",
+      "timestamp_iso": "2026-12-20T09:35:16.139Z",
+      "user": {
+        "id": "237719657",
+        "display_name": "Fossabot",
+        "login": "fossabot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/719a0ffa-6c86-4321-83f1-44990fd644bc-profile_image-70x70.png",
+        "color": "#1976D2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "JoqniX is now live! Streaming IRL: \u304a\u305d\u3068\u96d1\u8ac7\u30fbOutdoor Stream #28\u250a \u2726 It's Snowing in Japan\u2744\ufe0f ! My First reaction to snow! \ud83c\udf8b\ud83c\udf1f\u2728~ EN/JP | JoqniX"
+        }
+      ]
+    },
+    {
+      "id": "758fe663-2ea5-4495-9b52-95d83129921e",
+      "timestamp_seconds": 14,
+      "timestamp_hms": "00:00:14",
+      "timestamp_iso": "2026-12-20T09:35:16.83Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Sery_Bot is here "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a4648bf8dbbd4b8380c59c8c761427c1",
+          "name": "seryboArrive"
+        }
+      ]
+    },
+    {
+      "id": "7c0254ca-43ef-4edd-9490-3ae8ffeb729b",
+      "timestamp_seconds": 133,
+      "timestamp_hms": "00:02:13",
+      "timestamp_iso": "2026-12-20T09:37:16.002Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "purple-recap",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "W snow"
+        }
+      ]
+    },
+    {
+      "id": "3ca72562-f143-4fd2-ba21-1f414c8facaa",
+      "timestamp_seconds": 139,
+      "timestamp_hms": "00:02:19",
+      "timestamp_iso": "2026-12-20T09:37:22.165Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "purple-recap",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "konada3431 watched 5 consecutive streams and sparked a watch streak! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_3cc9d77176884532a07d1551af2c0270",
+          "name": "uchuuHeartLoveLuv"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_3cc9d77176884532a07d1551af2c0270",
+          "name": "uchuuHeartLoveLuv"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_3cc9d77176884532a07d1551af2c0270",
+          "name": "uchuuHeartLoveLuv"
+        }
+      ]
+    },
+    {
+      "id": "c174e0e4-5dab-4e92-849a-a1386a6e7e8a",
+      "timestamp_seconds": 305,
+      "timestamp_hms": "00:05:05",
+      "timestamp_iso": "2026-12-20T09:40:08.263Z",
+      "user": {
+        "id": "169375589",
+        "display_name": "OldManWindbreaker",
+        "login": "oldmanwindbreaker",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/081315de-977c-4b72-b7a2-39c425057f3f-profile_image-70x70.jpeg",
+        "color": "#1E90FF",
+        "badges": [
+          {
+            "_id": "snorlax",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Hello & g'times, Joqnix & chat "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_ad14978852d347029c4dd905cd03390a",
+          "name": "joqnixPat"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_18479de9ad48456aab82a8c9e24e864b",
+          "name": "HenloThere"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_6c4c57173fd94c96b3e0c0365b3c849e",
+          "name": "joqnixHydrate"
+        }
+      ]
+    },
+    {
+      "id": "1f67ca9d-b2b0-4186-8ac8-12ea7c7589e6",
+      "timestamp_seconds": 551,
+      "timestamp_hms": "00:09:11",
+      "timestamp_iso": "2026-12-20T09:44:14.491Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "An ad break is starting soon! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    },
+    {
+      "id": "d8abf8a7-98da-4511-bc94-89f132cd4eaa",
+      "timestamp_seconds": 621,
+      "timestamp_hms": "00:10:21",
+      "timestamp_iso": "2026-12-20T09:45:23.761Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "A 90 second ad break is starting! Thank you for sticking with us through this break! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a4648bf8dbbd4b8380c59c8c761427c1",
+          "name": "seryboArrive"
+        },
+        {
+          "type": "text",
+          "text": " Ads help support my content. Consider subscribing to remove ads and support the stream!"
+        }
+      ]
+    },
+    {
+      "id": "0b9b45fa-356e-4643-80e5-511278612fc4",
+      "timestamp_seconds": 711,
+      "timestamp_hms": "00:11:51",
+      "timestamp_iso": "2026-12-20T09:46:53.797Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "The ad break is finishing now! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_a4648bf8dbbd4b8380c59c8c761427c1",
+          "name": "seryboArrive"
+        }
+      ]
+    },
+    {
+      "id": "088fe41f-ec4d-426c-a73d-8aeab5202dcb",
+      "timestamp_seconds": 729,
+      "timestamp_hms": "00:12:09",
+      "timestamp_iso": "2026-12-20T09:47:12.539Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "purple-recap",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "SNOWWW"
+        }
+      ]
+    },
+    {
+      "id": "7a430617-4395-4e07-95fa-3fc839d078b1",
+      "timestamp_seconds": 742,
+      "timestamp_hms": "00:12:22",
+      "timestamp_iso": "2026-12-20T09:47:24.915Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "purple-recap",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Stream where?"
+        }
+      ]
+    },
+    {
+      "id": "4bee16be-b70c-4f61-a94f-9ef4c479c12f",
+      "timestamp_seconds": 914,
+      "timestamp_hms": "00:15:14",
+      "timestamp_iso": "2026-12-20T09:50:17.419Z",
+      "user": {
+        "id": "169375589",
+        "display_name": "OldManWindbreaker",
+        "login": "oldmanwindbreaker",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/081315de-977c-4b72-b7a2-39c425057f3f-profile_image-70x70.jpeg",
+        "color": "#1E90FF",
+        "badges": [
+          {
+            "_id": "snorlax",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Still afternoon here. So, it's warmer than there, at least. "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_692f743d3e7147068bb1ddf842f9b99d",
+          "name": "GoodOne"
+        },
+        {
+          "type": "text",
+          "text": " But seriously, I'm having a late lunch after just realizing that I skipped breakfast & got lightheaded. "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_1bb077aba1754a77adedbf52250cbcab",
+          "name": "akkoakKoDogHypno"
+        }
+      ]
+    },
+    {
+      "id": "9168e441-3760-46a4-ace5-b69285a10319",
+      "timestamp_seconds": 1215,
+      "timestamp_hms": "00:20:15",
+      "timestamp_iso": "2026-12-20T09:55:18.695Z",
+      "user": {
+        "id": "1008787348",
+        "display_name": "VictorMrinmoyVT",
+        "login": "victormrinmoyvt",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0c26b0d3-3ed3-4f49-88bb-39f4604aaa76-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": []
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Your live stream always look like a start to Analog horror series on youtube"
+        }
+      ]
+    },
+    {
+      "id": "b50d6849-464c-423c-bd92-85dc3c5adefa",
+      "timestamp_seconds": 1241,
+      "timestamp_hms": "00:20:41",
+      "timestamp_iso": "2026-12-20T09:55:44.683Z",
+      "user": {
+        "id": "1008787348",
+        "display_name": "VictorMrinmoyVT",
+        "login": "victormrinmoyvt",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0c26b0d3-3ed3-4f49-88bb-39f4604aaa76-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": []
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "The \"live\" live stream"
+        }
+      ]
+    },
+    {
+      "id": "7cbe5929-202f-4cec-8964-5297ea281faf",
+      "timestamp_seconds": 1246,
+      "timestamp_hms": "00:20:46",
+      "timestamp_iso": "2026-12-20T09:55:49.655Z",
+      "user": {
+        "id": "1008787348",
+        "display_name": "VictorMrinmoyVT",
+        "login": "victormrinmoyvt",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0c26b0d3-3ed3-4f49-88bb-39f4604aaa76-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": []
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "And hello there"
+        }
+      ]
+    },
+    {
+      "id": "26864459-7f7d-45ca-b939-1fa33ca231f9",
+      "timestamp_seconds": 1343,
+      "timestamp_hms": "00:22:23",
+      "timestamp_iso": "2026-12-20T09:57:26.063Z",
+      "user": {
+        "id": "237719657",
+        "display_name": "Fossabot",
+        "login": "fossabot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/719a0ffa-6c86-4321-83f1-44990fd644bc-profile_image-70x70.png",
+        "color": "#1976D2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "@joqnix just tweeted: \u304a\u305d\u3068\u96d1\u8ac7\u30fbOutdoor Stream #28\u250a \u2726 It's Snowing in Japan\u2744\ufe0f ! My First reaction to snow! \ud83c\udf8b\ud83c\udf1f\u2728~ EN/JP | JoqniX https://t.co/TYb5NWVDj3 - https://x.com/joqnix/status/2134588959535890450"
+        }
+      ]
+    },
+    {
+      "id": "d7d1111d-d8f1-4c1d-adda-8d961e0f17da",
+      "timestamp_seconds": 1446,
+      "timestamp_hms": "00:24:06",
+      "timestamp_iso": "2026-12-20T09:59:09.29Z",
+      "user": {
+        "id": "1008787348",
+        "display_name": "VictorMrinmoyVT",
+        "login": "victormrinmoyvt",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0c26b0d3-3ed3-4f49-88bb-39f4604aaa76-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": []
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Brother 1\u00b0c,Imma freeze lol"
+        }
+      ]
+    },
+    {
+      "id": "f38cf566-f654-4bc7-87e0-78b5ba275d9c",
+      "timestamp_seconds": 1498,
+      "timestamp_hms": "00:24:58",
+      "timestamp_iso": "2026-12-20T10:00:01.647Z",
+      "user": {
+        "id": "1008787348",
+        "display_name": "VictorMrinmoyVT",
+        "login": "victormrinmoyvt",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0c26b0d3-3ed3-4f49-88bb-39f4604aaa76-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": []
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Oomagaad"
+        }
+      ]
+    },
+    {
+      "id": "6511af22-7eef-4650-9d9a-807252bd4981",
+      "timestamp_seconds": 1532,
+      "timestamp_hms": "00:25:32",
+      "timestamp_iso": "2026-12-20T10:00:34.952Z",
+      "user": {
+        "id": "169375589",
+        "display_name": "OldManWindbreaker",
+        "login": "oldmanwindbreaker",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/081315de-977c-4b72-b7a2-39c425057f3f-profile_image-70x70.jpeg",
+        "color": "#1E90FF",
+        "badges": [
+          {
+            "_id": "snorlax",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "I guess my last bessage was too long. It stopped in the biddle of reading that."
+        }
+      ]
+    },
+    {
+      "id": "2e47446c-18f5-4149-9167-f7ab28fd02a4",
+      "timestamp_seconds": 1541,
+      "timestamp_hms": "00:25:41",
+      "timestamp_iso": "2026-12-20T10:00:44.383Z",
+      "user": {
+        "id": "169375589",
+        "display_name": "OldManWindbreaker",
+        "login": "oldmanwindbreaker",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/081315de-977c-4b72-b7a2-39c425057f3f-profile_image-70x70.jpeg",
+        "color": "#1E90FF",
+        "badges": [
+          {
+            "_id": "snorlax",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "*message *middle"
+        }
+      ]
+    },
+    {
+      "id": "719896ba-ede2-408a-847c-4e706bd5f8e4",
+      "timestamp_seconds": 1564,
+      "timestamp_hms": "00:26:04",
+      "timestamp_iso": "2026-12-20T10:01:07.557Z",
+      "user": {
+        "id": "1008787348",
+        "display_name": "VictorMrinmoyVT",
+        "login": "victormrinmoyvt",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/0c26b0d3-3ed3-4f49-88bb-39f4604aaa76-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": []
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "It is working tho,anyway imma head out,happy walking  Mr.joq"
+        }
+      ]
+    },
+    {
+      "id": "22bb77e1-0e66-4fce-9508-1d40529ccaf9",
+      "timestamp_seconds": 1598,
+      "timestamp_hms": "00:26:38",
+      "timestamp_iso": "2026-12-20T10:01:41.688Z",
+      "user": {
+        "id": "169375589",
+        "display_name": "OldManWindbreaker",
+        "login": "oldmanwindbreaker",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/081315de-977c-4b72-b7a2-39c425057f3f-profile_image-70x70.jpeg",
+        "color": "#1E90FF",
+        "badges": [
+          {
+            "_id": "snorlax",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Yeah, you read it, thanks. TTS couldn't finish reading it, tho."
+        }
+      ]
+    },
+    {
+      "id": "32bd9637-b960-4240-8201-3387bb3af07f",
+      "timestamp_seconds": 1601,
+      "timestamp_hms": "00:26:41",
+      "timestamp_iso": "2026-12-20T10:01:44.285Z",
+      "user": {
+        "id": "653164267",
+        "display_name": "dj_mator906",
+        "login": "dj_mator906",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/1a13d0a7-00dd-4680-bc61-4a967d18523e-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": []
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "nice, can i eat one"
+        }
+      ]
+    },
+    {
+      "id": "5b2db406-238c-4ca5-96af-f031f21f6b34",
+      "timestamp_seconds": 1769,
+      "timestamp_hms": "00:29:29",
+      "timestamp_iso": "2026-12-20T10:04:31.739Z",
+      "user": {
+        "id": "1379371896",
+        "display_name": "konada3431",
+        "login": "konada3431",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/37fe4c0c-ad4d-4d64-924d-f425a4275862-profile_image-70x70.jpeg",
+        "color": "#FF69B4",
+        "badges": [
+          {
+            "_id": "purple-recap",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Must be nice in the snow"
+        }
+      ]
+    },
+    {
+      "id": "fb2c06de-cd03-4f0b-b33b-c80e0f8dd733",
+      "timestamp_seconds": 2354,
+      "timestamp_hms": "00:39:14",
+      "timestamp_iso": "2026-12-20T10:14:17.652Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "An ad break is starting soon! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    },
+    {
+      "id": "f2e6368c-25c4-4dbc-a074-2b9804d7452c",
+      "timestamp_seconds": 2420,
+      "timestamp_hms": "00:40:20",
+      "timestamp_iso": "2026-12-20T10:15:23.566Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "A 90 second ad break is starting! Thank you for sticking with us through this break! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_6b30e6913df444a18638bd61781e7c6f",
+          "name": "seryboDance"
+        },
+        {
+          "type": "text",
+          "text": " Ads help support my content. Consider subscribing to remove ads and support the stream!"
+        }
+      ]
+    },
+    {
+      "id": "7bbf5aaa-9539-4c91-b83e-1dfea5bcea55",
+      "timestamp_seconds": 2511,
+      "timestamp_hms": "00:41:51",
+      "timestamp_iso": "2026-12-20T10:16:53.829Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "The ad break is finishing now! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_6b30e6913df444a18638bd61781e7c6f",
+          "name": "seryboDance"
+        }
+      ]
+    },
+    {
+      "id": "70b2bdeb-026e-4275-9dcc-9a308dba2d10",
+      "timestamp_seconds": 2642,
+      "timestamp_hms": "00:44:02",
+      "timestamp_iso": "2026-12-20T10:19:04.732Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Rokuyash subscribed at Tier 1. They've subscribed for 28 months, currently on a 3 month streak! Joq you forgot my watches?!"
+        }
+      ]
+    },
+    {
+      "id": "9be2a19e-af3a-4e3c-8598-eec10127a2f8",
+      "timestamp_seconds": 2684,
+      "timestamp_hms": "00:44:44",
+      "timestamp_iso": "2026-12-20T10:19:47.093Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Kanojo-san desuka?"
+        }
+      ]
+    },
+    {
+      "id": "6db773ef-69c1-446e-ab39-5591965e0892",
+      "timestamp_seconds": 2719,
+      "timestamp_hms": "00:45:19",
+      "timestamp_iso": "2026-12-20T10:20:22.549Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Yahello Tomodachi-san"
+        }
+      ]
+    },
+    {
+      "id": "f5c234c4-32db-4f76-a289-7a6a0d99649e",
+      "timestamp_seconds": 2848,
+      "timestamp_hms": "00:47:28",
+      "timestamp_iso": "2026-12-20T10:22:31.145Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Zenzen ii desu Ego jouzu"
+        }
+      ]
+    },
+    {
+      "id": "1d3c449c-d516-4631-822e-33225a9fe809",
+      "timestamp_seconds": 2967,
+      "timestamp_hms": "00:49:27",
+      "timestamp_iso": "2026-12-20T10:24:30.39Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "nah aoi haru ka"
+        }
+      ]
+    },
+    {
+      "id": "09d1f951-2db7-4df6-a30e-0e7eec62706c",
+      "timestamp_seconds": 2976,
+      "timestamp_hms": "00:49:36",
+      "timestamp_iso": "2026-12-20T10:24:39.371Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "just say chatters say aoi haru ka"
+        }
+      ]
+    },
+    {
+      "id": "3ee13901-f7fc-4923-85ea-9d1f2b48d9be",
+      "timestamp_seconds": 3078,
+      "timestamp_hms": "00:51:18",
+      "timestamp_iso": "2026-12-20T10:26:21.572Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "get your homie da food"
+        }
+      ]
+    },
+    {
+      "id": "836b8577-fc84-481f-a0d0-d05423e6d428",
+      "timestamp_seconds": 3206,
+      "timestamp_hms": "00:53:26",
+      "timestamp_iso": "2026-12-20T10:28:29.432Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "no snow story , but i almost lost hands cuz i stuck hand to the freezer"
+        }
+      ]
+    },
+    {
+      "id": "dee7d994-7f08-404f-bb7e-38d94839356c",
+      "timestamp_seconds": 3281,
+      "timestamp_hms": "00:54:41",
+      "timestamp_iso": "2026-12-20T10:29:44.161Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "wet hands and defrosted freeze"
+        }
+      ]
+    },
+    {
+      "id": "4e48b4ca-1c92-4a6c-8030-50ef0534e33e",
+      "timestamp_seconds": 3355,
+      "timestamp_hms": "00:55:55",
+      "timestamp_iso": "2026-12-20T10:30:57.785Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "flora is plants"
+        }
+      ]
+    },
+    {
+      "id": "c9955d5a-18a0-45d1-8e52-33a358d48d76",
+      "timestamp_seconds": 3367,
+      "timestamp_hms": "00:56:07",
+      "timestamp_iso": "2026-12-20T10:31:09.811Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "last christmas i gave you my heart ahh weather"
+        }
+      ]
+    },
+    {
+      "id": "b8419187-d103-453c-9020-54889834ccbb",
+      "timestamp_seconds": 3521,
+      "timestamp_hms": "00:58:41",
+      "timestamp_iso": "2026-12-20T10:33:44.31Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "Nicest Japanese person after seeing someones umbrellla: imma take it"
+        }
+      ]
+    },
+    {
+      "id": "eaf70086-3d2a-43ec-ae5a-2db8ce0a0bcc",
+      "timestamp_seconds": 3643,
+      "timestamp_hms": "01:00:43",
+      "timestamp_iso": "2026-12-20T10:35:46.53Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "bro is talking bout some merch when i have asked me to get info abut shinkalion seiko watch"
+        }
+      ]
+    },
+    {
+      "id": "c284aa21-a19e-4d4f-8299-7402980622c0",
+      "timestamp_seconds": 3708,
+      "timestamp_hms": "01:01:48",
+      "timestamp_iso": "2026-12-20T10:36:51.633Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "just get info , i will send someone else to get it its not u carry that much yen"
+        }
+      ]
+    },
+    {
+      "id": "78641dc0-f7d1-47f6-be3a-3595d8ebb22b",
+      "timestamp_seconds": 3758,
+      "timestamp_hms": "01:02:38",
+      "timestamp_iso": "2026-12-20T10:37:41.02Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "which duck stays at 1 C"
+        }
+      ]
+    },
+    {
+      "id": "2fc166e4-1802-4790-bd59-753dc5aec842",
+      "timestamp_seconds": 3917,
+      "timestamp_hms": "01:05:17",
+      "timestamp_iso": "2026-12-20T10:40:20.672Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "I also was working on tts , and added alerts lmao and i saw using it too , wispho really had that and i didnt check"
+        }
+      ]
+    },
+    {
+      "id": "779b8272-630c-41ae-9f1e-6cf59d0d6733",
+      "timestamp_seconds": 3958,
+      "timestamp_hms": "01:05:58",
+      "timestamp_iso": "2026-12-20T10:41:00.967Z",
+      "user": {
+        "id": "589508665",
+        "display_name": "Rokuyash",
+        "login": "rokuyash",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/02a1e9df-09e3-46b3-bdfd-c017d8a80c3f-profile_image-70x70.png",
+        "color": "#FF0000",
+        "badges": [
+          {
+            "_id": "hype-train",
+            "version": "2"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "nah its inbuilt"
+        }
+      ]
+    },
+    {
+      "id": "171a7b14-1fb4-4e06-a292-c62bd5c36c47",
+      "timestamp_seconds": 4154,
+      "timestamp_hms": "01:09:14",
+      "timestamp_iso": "2026-12-20T10:44:17.622Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "An ad break is starting soon! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_35a346bf76aa4fd69b430f97cdadbafc",
+          "name": "seryboLove"
+        }
+      ]
+    },
+    {
+      "id": "ba6bf20f-b02c-4c7e-a22d-b257f47ad880",
+      "timestamp_seconds": 4220,
+      "timestamp_hms": "01:10:20",
+      "timestamp_iso": "2026-12-20T10:45:23.659Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "A 90 second ad break is starting! Thank you for sticking with us through this break! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_6b30e6913df444a18638bd61781e7c6f",
+          "name": "seryboDance"
+        },
+        {
+          "type": "text",
+          "text": " Ads help support my content. Consider subscribing to remove ads and support the stream!"
+        }
+      ]
+    },
+    {
+      "id": "2a4a218f-6ff1-4e72-a6b3-fbccefc9517f",
+      "timestamp_seconds": 4311,
+      "timestamp_hms": "01:11:51",
+      "timestamp_iso": "2026-12-20T10:46:53.723Z",
+      "user": {
+        "id": "402337290",
+        "display_name": "Sery_Bot",
+        "login": "sery_bot",
+        "avatar_url": "https://static-cdn.jtvnw.net/jtv_user_pictures/51f9ca15-6719-41bb-9763-af9da8f6e73e-profile_image-70x70.png",
+        "color": "#8A2BE2",
+        "badges": [
+          {
+            "_id": "moderator",
+            "version": "1"
+          },
+          {
+            "_id": "bot-badge",
+            "version": "1"
+          }
+        ]
+      },
+      "message": [
+        {
+          "type": "text",
+          "text": "The ad break is finishing now! "
+        },
+        {
+          "type": "emote",
+          "id": "emotesv2_6b30e6913df444a18638bd61781e7c6f",
+          "name": "seryboDance"
+        }
+      ]
+    }
+  ]
+}
